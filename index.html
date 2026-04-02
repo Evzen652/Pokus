@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adaptivní učení a diagnostika</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Adaptivní učení a diagnostika</h1>
+      <p class="muted">Interaktivní ukázka v prohlížeči (bez kopírování odpovědí).</p>
+
+      <section id="intro" class="card">
+        <h2>Jak to funguje</h2>
+        <ul>
+          <li>Otázky se vybírají podle aktuální odhadované úrovně v tématu.</li>
+          <li>Správná odpověď úroveň zvýší, špatná sníží.</li>
+          <li>Na konci dostaneš diagnostiku pro každé téma.</li>
+        </ul>
+        <button id="startBtn">Spustit test</button>
+      </section>
+
+      <section id="quiz" class="card hidden">
+        <div class="quiz-head">
+          <span id="topicBadge"></span>
+          <span id="progress"></span>
+        </div>
+        <h2 id="question"></h2>
+        <div id="options" class="options"></div>
+        <p id="feedback" class="feedback"></p>
+      </section>
+
+      <section id="result" class="card hidden">
+        <h2>Výsledná diagnostika</h2>
+        <ul id="diagnostics"></ul>
+        <button id="restartBtn">Spustit znovu</button>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

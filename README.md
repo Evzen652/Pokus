@@ -8,7 +8,13 @@ Jednoduchý prototyp **aplikace pro adaptivní učení a diagnostiku**.
 - Adaptivně vybírá další otázku podle aktuální odhadované úrovně.
 - Na konci vygeneruje stručnou diagnostiku a doporučení pro další učení.
 
-## Spuštění
+## Spuštění webové verze (doporučeno)
+```bash
+python3 -m http.server 8000
+```
+Pak otevři v prohlížeči: `http://localhost:8000`.
+
+## Spuštění CLI verze
 ```bash
 python3 app.py
 ```
